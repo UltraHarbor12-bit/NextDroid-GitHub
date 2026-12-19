@@ -2,7 +2,7 @@
 
 An independent Android ARM64 port of *Digimon World – Next Order* based on the PS Vita edition. The goal is to make the game comfortable to play on a phone, with touch controls, local saves and an English interface.
 
-**Source and documentation only.** This repository contains selected port components, technical indexes and tests. It does not include an APK, a complete Unity project, the game's extracted scripts, game archives, translations, DLC payloads, artwork, audio, videos, keys or saves. A standalone game cannot be built from this repository.
+**Source and documentation only.** This repository contains selected port components, technical indexes and tests. It does not include a complete Unity project, the game's extracted scripts, game archives, translations, DLC payloads, artwork, audio, videos, keys or saves. A standalone game cannot be built from this repository.
 
 ## What changed from the Vita version
 
